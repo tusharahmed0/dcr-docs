@@ -1,4 +1,4 @@
-# dcr-docs
+ # dcr-docs
 
 The source of [docs.dcr.pw](https://docs.dcr.pw/): documentation for Decred
 users and developers, and a web edition of the Decred technical whitepaper.
